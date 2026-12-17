@@ -1,5 +1,6 @@
 # mauricerinstall
 
+![mauricerinstall logo](logo.svg){ align=right width="139" }
 Install BEAST2 packages for [mauricer](https://github.com/ropensci/mauricer),
 a sub-package of [babette](https://github.com/ropensci/babette).
 
