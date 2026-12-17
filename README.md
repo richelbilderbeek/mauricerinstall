@@ -30,4 +30,6 @@ An introduction video:
 
  * [YouTube video about mauricer](https://youtu.be/Yk737gorcrw)
 
+## Website
 
+See [the mauricerinstall website](https://richelbilderbeek.github.io/mauricerinstall/).
