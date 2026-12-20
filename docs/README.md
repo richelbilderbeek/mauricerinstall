@@ -31,5 +31,4 @@ An introduction video:
 
 ## Links
 
-* [Source code](https://github.com/richelbilderbeek/mauricerinstall)
 * [Functions](functions.md)
