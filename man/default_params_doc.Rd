@@ -5,7 +5,16 @@
 \title{This function does nothing. It is intended to inherit is parameters'
 documentation.}
 \usage{
-default_params_doc(beast2_folder, has_internet, name, show_warnings, verbose)
+default_params_doc(
+  beast2_folder,
+  beast2_version,
+  has_internet,
+  home_folder,
+  name,
+  os,
+  show_warnings,
+  verbose
+)
 }
 \arguments{
 \item{beast2_folder}{the folder where the BEAST2 is installed.
@@ -18,11 +27,18 @@ Use \link[beastier]{get_default_beast2_bin_path}
 Use \link[beastier]{get_default_beast2_jar_path}
   to get the full path to the default BEAST2 jar file.}
 
+\item{beast2_version}{the version of BEAST2, for example, \code{2.6.0}}
+
 \item{has_internet}{boolean to indicate if the user has access to the
 internet. By default, this value equals the result
 of \code{curl::has_internet}}
 
+\item{home_folder}{the user's home folder}
+
 \item{name}{the package's name}
+
+\item{os}{name of the operating system, must be \code{unix} (Linux),
+\code{mac} (Mac) or \code{win} (Windows)}
 
 \item{show_warnings}{set to TRUE to show warnings}
 

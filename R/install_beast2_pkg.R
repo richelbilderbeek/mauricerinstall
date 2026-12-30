@@ -46,6 +46,12 @@ install_beast2_pkg <- function(
       )
     )
   }
+  # Without this folder, some versions of BEAST2 cannot install a package
+  mauricerinstall::create_beast2_pkgs_folder(
+    beast2_version = beastier::get_beast2_version(
+      beastier::get_default_beast2_jar_path(beast2_folder = beast2_folder)
+    )
+  )
   # java -cp beast.jar beast.util.PackageManager -add bacter
   cmds <- c(
     beastier::get_default_java_path(),
